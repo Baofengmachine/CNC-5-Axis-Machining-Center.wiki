@@ -1,5 +1,3 @@
-# What Are The Trending Benefits Of CNC 5 Axis Machining Center?
-
 Three linear axes move traditional CNC machines (X, Y, and Z). [CNC 5 Axis Machining Center](https://www.baofengmachine.com/product/gantry-5-axis-cnc-machine.html) can move in two more rotating axes than the three linear axes. Similarly, Over traditional three-axis machining, the ability to accurately move the workpiece without removing it has significant advantages.
 
 ## Five advantages of CNC 5 Axis Machining Center
